@@ -1,42 +1,18 @@
 export const projects = [
   {
-    title: "Let's Chat",
+    title: "Azure Data Pipeline",
     tools: [
-      "MongoDB",
-      "Express",
-      "React",
-      "Nodejs",
-      "WebSockets",
-      "Tailwind CSS",
-      "React Router",
+      "Azure Data Lake",
+      "Azure Data Lake",
+      "Pyspark",
+      "ETL",
+      "Azure Synapse",
+      "Data bricks",
+      "Power BI",
     ],
-    role: "Full Stack Developer",
+    role: "ETL Developer",
     description:
-      "Built a full-stack real-time chat app using MERN stack with Socket.IO to support one-to-one and group messaging, typing indicators, and instant delivery updates",
-    link: "https://hiletschat.netlify.app/",
+      "I ingested raw data into Azure Data Lake and automated workflows using Azure Data Factory. In Databricks, I performed PySpark-based data cleaning and transformation before loading the processed data into the Azure Synapse structured warehouse. I also built interactive dashboards in Power BI to deliver insights and reporting. This work demonstrates my full-cycle ETL execution, data engineering, and cloud integration expertise.Need it more concise or resume-focused?",
   },
-  {
-    title: "AI Powered Smart Email Assistent",
-    tools: ["Java", "Spring Boot", "Gemini AI", "Chrome Extention"],
-    role: "Full Stack Developer",
-    description:
-      "Smart Email Assistent built using Spring Boot, Reactive Programing, Reactjs, Chrome Extension, Gemini AI",
-    link: "https://github.com/SravanKumarNC/Smart-Email-Assistent",
-  },
-  {
-    title: "TeamColab",
-    tools: [
-      "React",
-      "Node.js",
-      "Express.js",
-      "webSockets",
-      "Canvas",
-      "TailwindCSS",
-      "Redux",
-    ],
-    role: "Software Engineer",
-    description:
-      "Developed a collaborative whiteboard with drawing tools, shapes, layers, styles, and undo/redo features. Built a WebSocket backend enabling real-time multi-user collaboration with integrated chat functionality.Designed scalable Redux state slices for canvas, styles, and history while ensuring fully serializable updates",
-    link: "https://teamcolab.netlify.app/",
-  },
+
 ];

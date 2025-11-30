@@ -1,20 +1,20 @@
 export const education = [
   {
-    institution: "JNTUACEK College of Engineering",
+    institution: "Sri Venkateswara Engineering college",
     degree: "B.Tech",
-    duration: "2018 - 2022",
+    duration: "2019 - 2023",
     details: "Graduated with First Class Honors. Specialized in Software Engineering and Cloud Computing."
   },
   {
-    institution: "Narayana Junior College",
+    institution: "Sri Chaithanya Junior College",
     degree: "Higher Secondary",
-    duration: "2016 - 2018",
-    details: "Focused on Mathematics, Physics, and Computer Science."
+    duration: "2017 - 2019",
+    details: "Focused on Mathematics, Physics, and chemistry."
   },
   {
-    institution: "Venu vidhya vihar",
+    institution: "A P Model School",
     degree: "Secondary 10th grade",
-    duration: "2016",
+    duration: "2017",
     details: "Focused on Mathematics, Physics"
   }
 ];

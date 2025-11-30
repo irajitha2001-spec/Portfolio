@@ -1,11 +1,10 @@
 export const contact = {
-  email: "sravanlumarnc12@gmail.com",
-  phone: "+91-9182695275",
+  email : "irajitha2001@gmail.com",
+  phone: "+91 ",
   location: "Banglore, India",
   socials: {
-    github: "https://github.com/yourprofile",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://twitter.com/yourprofile",
-    leetcode: "https://leetcode.com/u/SravanKumarNC/"
+    github: "https://github.com/irajitha2001-spec",
+    linkedin: "https://www.linkedin.com/in/rajitha-reddy-aa3b94360/",
+    leetcode: "https://leetcode.com/u/pRajithaReddy/"
   },
 };
